@@ -1,0 +1,11 @@
+D:\faculdade\seguranca\keylogger\target\debug\deps\env_logger-bf42d710fc6e0c10.d: C:\Users\jlmac\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\env_logger-0.11.9\src\lib.rs C:\Users\jlmac\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\env_logger-0.11.9\src\logger.rs C:\Users\jlmac\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\env_logger-0.11.9\src\writer\mod.rs C:\Users\jlmac\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\env_logger-0.11.9\src\writer\buffer.rs C:\Users\jlmac\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\env_logger-0.11.9\src\writer\target.rs C:\Users\jlmac\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\env_logger-0.11.9\src\fmt\mod.rs C:\Users\jlmac\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\env_logger-0.11.9\src\fmt\humantime.rs
+
+D:\faculdade\seguranca\keylogger\target\debug\deps\libenv_logger-bf42d710fc6e0c10.rmeta: C:\Users\jlmac\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\env_logger-0.11.9\src\lib.rs C:\Users\jlmac\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\env_logger-0.11.9\src\logger.rs C:\Users\jlmac\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\env_logger-0.11.9\src\writer\mod.rs C:\Users\jlmac\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\env_logger-0.11.9\src\writer\buffer.rs C:\Users\jlmac\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\env_logger-0.11.9\src\writer\target.rs C:\Users\jlmac\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\env_logger-0.11.9\src\fmt\mod.rs C:\Users\jlmac\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\env_logger-0.11.9\src\fmt\humantime.rs
+
+C:\Users\jlmac\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\env_logger-0.11.9\src\lib.rs:
+C:\Users\jlmac\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\env_logger-0.11.9\src\logger.rs:
+C:\Users\jlmac\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\env_logger-0.11.9\src\writer\mod.rs:
+C:\Users\jlmac\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\env_logger-0.11.9\src\writer\buffer.rs:
+C:\Users\jlmac\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\env_logger-0.11.9\src\writer\target.rs:
+C:\Users\jlmac\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\env_logger-0.11.9\src\fmt\mod.rs:
+C:\Users\jlmac\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\env_logger-0.11.9\src\fmt\humantime.rs:

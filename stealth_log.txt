@@ -1,0 +1,6 @@
+[2026-02-20 13:27:07] e
+[2026-02-20 13:27:09] tstando je<Backspace>
+[2026-02-20 13:27:12] <Backspace>je<Backspace>keylo
+[2026-02-20 13:27:14] f<Backspace>gg
+[2026-02-20 13:27:20] er<LControl>
+[2026-02-20 13:28:38] <Grave><LControl>

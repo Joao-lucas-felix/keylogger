@@ -4,3 +4,9 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+device_query = "*" 
+chrono = "*" 
+getopts = "*"
+libc = "*"
+env_logger = "*"
+log = "*"
